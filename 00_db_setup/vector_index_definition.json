@@ -1,0 +1,17 @@
+{
+    "fields": [
+      {
+        "indexingMethod": "hnsw",
+        "numDimensions": 1024,
+        "path": "voyage4-float",
+        "quantization": "binary",
+        "similarity": "dotProduct",
+        "type": "vector"
+      },
+      {
+        "path": "genres",
+        "type": "filter"
+      }
+    ],
+    "numPartitions": 1
+}
